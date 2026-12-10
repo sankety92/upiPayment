@@ -14,3 +14,7 @@ RUN install-php-extensions \
 
 COPY . /app
 WORKDIR /app
+
+EXPOSE 8080
+
+ENV SERVER_NAME=:8080
