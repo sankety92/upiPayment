@@ -664,6 +664,12 @@ class InstallationManager
                 'supported' => true,
                 'message' => 'Apache mod_php execution detected.',
             ],
+            'frankenphp' => [
+                'name' => 'FrankenPHP',
+                'status' => 'compatible',
+                'supported' => true,
+                'message' => 'FrankenPHP execution detected.',
+            ],
         ];
 
         if (isset($compatible[$sapi])) {
